@@ -16,7 +16,7 @@
     "ajv": "^6.12.6",
     "expand-tilde": "^2.0.2",
     "fs-extra": "^10.1.0",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.1.1"
   },
   "devDependencies": {
     "@ts-schema-autogen/cli": "^0.1.2",
